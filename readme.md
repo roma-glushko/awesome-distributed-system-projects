@@ -119,6 +119,7 @@ This repository contains list of distributed system projects with open source co
 - (Golang) [janus - a lightweight API gateway and management platform](https://github.com/motiv-labs/janus)
 - (Golang) [Lura - ultra performance API gateway with middlewares](https://github.com/luraproject/lura)
 - (Python) [MLFLow Gateway - an LLM proxy](https://github.com/mlflow/mlflow/tree/master/mlflow/gateway)
+- (Rust) [Doubleword Control Layer - a high-performance AI model gateway providing unified access to LLMs behind a single auth layer, with API key generation, user management, and request logging](https://github.com/doublewordai/control-layer)
 
 ## Locking
 
