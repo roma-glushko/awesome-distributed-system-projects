@@ -25,6 +25,7 @@ This repository contains list of distributed system projects with open source co
 - (C) [memcached - a high performance multithreaded event-based key/value cache store intended to be used in a distributed system](https://github.com/memcached/memcached)
 - (C) [redis - an in-memory database with various value types that persists on disk](https://github.com/redis/redis)
 - (Rust) [TiKV - a distributed transactional key-value database, originally created to complement TiDB](https://github.com/tikv/tikv)
+- (C++) [Leaves](https://github.com/kochelmonster/leaves) - A high-performance, header-only C++20 embedded key-value database with ACID transactions, copy-on-write snapshots, lock-free readers, multi-writer support, and deterministic replication.
 - (C++) [leveldb - a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values](https://github.com/google/leveldb)
 - (Golang) [goleveldb - a LevelDB implemented in Golang](https://github.com/syndtr/goleveldb)
 - (Golang) [summitdb - an in-memory, NoSQL key/value database. It persists to disk, uses the Raft consensus algorithm, is ACID compliant, and built on a transactional and strongly-consistent model](https://github.com/tidwall/summitdb).It supports custom indexes, geospatial data, JSON documents, and user-defined JS scripting
